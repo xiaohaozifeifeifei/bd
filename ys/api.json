@@ -200,7 +200,17 @@
         "quickSearch": 1,
         "filterable": 1,
         "playerType": 2
-    },
+    },        {
+            "key": "py_zhaoju",
+            "name": "📱找剧AIᵖʸ｜Add",
+            "type": 3,
+            "api": "./py/zhaoju.py",
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "playerType": 2
+        },
         {
             "key": "py_央视",
             "name": "📱央视ᵖʸ｜聚合",
