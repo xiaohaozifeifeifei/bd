@@ -37,7 +37,10 @@
         "quickSearch": 1,
         "filterable": 1,
         "playerType": 2
-    },
+    },    {"key": "py_66大片", "name": "📱66大片ᵖʸ｜Add", "type": 3, "api": "./py/66大片.py", "searchable": 1, "changeable": 1, "quickSearch": 1, "filterable": 1, "playerType": 2},
+    {"key": "py_可可影视", "name": "📱可可影视ᵖʸ｜Add", "type": 3, "api": "./py/可可影视.py", "searchable": 1, "changeable": 1, "quickSearch": 1, "filterable": 1, "playerType": 2},
+    {"key": "py_哔哩哔哩", "name": "📱哔哩哔哩ᵖʸ｜Add", "type": 3, "api": "./py/哔哩哔哩.py", "searchable": 1, "changeable": 1, "quickSearch": 1, "filterable": 1, "playerType": 2},
+    {"key": "py_爱豆影院", "name": "📱爱豆影院ᵖʸ｜Add", "type": 3, "api": "./py/爱豆影院.py", "searchable": 1, "changeable": 1, "quickSearch": 1, "filterable": 1, "playerType": 2},
     {
         "key": "py_4K聚合专区",
         "name": "📱4K聚合专区ᵖʸ｜Add",
